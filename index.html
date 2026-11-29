@@ -35,12 +35,12 @@ a{color:inherit}
 .btn{display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
 .btn.primary{background:var(--gold);border-color:var(--gold);color:#0b1f3a}
 .btn:hover{transform:translateY(-2px)}
-.slot{position:relative;display:block;overflow:hidden;border-radius:16px;background:rgba(255,255,255,.08);border:2px dashed #7f9cc4;cursor:pointer;color:inherit}
+.slot{position:relative;display:block;overflow:hidden;border-radius:16px;background:rgba(255,255,255,.08);border:2px dashed #7f9cc4;color:inherit}
 .slot input{position:absolute;opacity:0;width:1px;height:1px}
 .slot img{display:none;width:100%;height:100%;object-fit:cover}
 .slot.has{border-style:solid;border-color:var(--gold)}
 .slot.has img{display:block}.slot.has .ph{display:none}
-.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1rem;font-weight:600}
+.ph{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1rem;font-weight:600}
 .ph small{display:block;font-weight:400;opacity:.8;margin-top:.3rem}
 .profile{aspect-ratio:4/5;max-width:340px;justify-self:center;width:100%;color:#fff}
 section{padding:4rem 0}
@@ -142,7 +142,7 @@ footer{padding:1rem 0 3rem;color:var(--muted);text-align:center;font-size:.95rem
 
     <section id="gallery">
       <h2>Gallery</h2>
-      <p class="sub">Add photos of your results, certificates or study life. Tap a box to choose an image.</p>
+      <p class="sub">Moments from my CA journey.</p>
       <div class="gallery">
         <label class="slot" data-file="images/gallery-1.jpg"><input type="file" accept="image/*" aria-label="Choose gallery image 1"><img alt="Gallery image 1"><span class="ph">Add image<small>images/gallery-1.jpg</small></span></label>
         <label class="slot" data-file="images/gallery-2.jpg"><input type="file" accept="image/*" aria-label="Choose gallery image 2"><img alt="Gallery image 2"><span class="ph">Add image<small>images/gallery-2.jpg</small></span></label>
@@ -164,9 +164,9 @@ footer{padding:1rem 0 3rem;color:var(--muted);text-align:center;font-size:.95rem
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
 document.querySelectorAll('.slot').forEach(function(s){
-  var img=s.querySelector('img'),inp=s.querySelector('input');
+  var img=s.querySelector('img'),inp=s.querySelector('input'),tried=0;if(inp)inp.remove();
   img.addEventListener('load',function(){s.classList.add('has')});
-  img.addEventListener('error',function(){s.classList.remove('has')});
+  img.addEventListener('error',function(){if(!tried){tried=1;img.src=s.dataset.file.replace('images/','');return}s.remove();var g=document.querySelector('#gallery .gallery');if(g&&!g.children.length){document.getElementById('gallery').remove();var l=document.querySelector('a[href="#gallery"]');if(l)l.remove()}});
   img.src=s.dataset.file;
   inp.addEventListener('change',function(e){
     var f=e.target.files[0];if(!f)return;
