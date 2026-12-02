@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Himanshu Shakya – CA Intermediate Student, Fatehabad Haryana</title>
 <meta name="description" content="Himanshu Shakya is a CA Intermediate student from Fatehabad, Haryana. Cleared CA Foundation in May 2026 and preparing for CA Intermediate in May 2027.">
-<meta property="og:title" content="Himanshu Shakya – CA Intermediate Student">
-<meta property="og:description" content="CA Foundation cleared May 2026. Preparing for CA Intermediate, May 2027.">
+<meta property="og:title" content="Himanshu Shakya – CA Intermediate Student, Fatehabad Haryana">
+<meta property="og:description" content="Himanshu Shakya is a CA Intermediate student from Fatehabad, Haryana. Cleared CA Foundation in May 2026 and preparing for CA Intermediate in May 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -115,6 +115,20 @@ footer{padding:0 0 3rem;color:var(--muted);text-align:center;font-size:.95rem}
 }
 @media (max-width:820px){.hero,.about,.groups{grid-template-columns:1fr}.hero{gap:2.5rem;padding-bottom:7.5rem}.hero-card{padding:1.8rem}.stats{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.nav{flex-wrap:wrap;row-gap:.3rem}.nav nav{width:100%;overflow-x:auto;gap:1.2rem;padding-bottom:.2rem;scrollbar-width:none}.nav nav::-webkit-scrollbar{display:none}.nav nav a{white-space:nowrap}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 6.5rem)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.btn::after,.btn::before{transition:none}.btn:hover,.btn:hover::after{transform:none}.js .reveal:not(.in){opacity:1;transform:none}.js .reveal{transition:none}}
+.nav nav a.active{color:#fff;border-bottom-color:#7c8cff}
+.page-head{position:relative;padding:3rem 0 4.5rem}
+.page-head h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.2rem,6vw,3.6rem);font-weight:700;letter-spacing:-1px;color:#fff}
+.page-head p{max-width:36rem;color:#d9e6f8;margin:0;font-size:1.1rem}
+.crumb{font-family:"Poppins",sans-serif;font-size:.85rem;color:#b9cdea;margin-bottom:.9rem}.crumb a{color:#fff}
+main.inner>section:first-child{padding-top:3.5rem}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-top:2rem}
+.card{--c:var(--indigo);display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;border-radius:22px;padding:1.7rem;background:var(--glass);border:1px solid var(--glass-b);border-top:6px solid var(--c);box-shadow:0 14px 34px var(--shadow),inset 0 1px 0 rgba(255,255,255,.6)}
+.card h3{font-size:1.45rem;color:var(--c)}.card p{margin:0;color:var(--muted)}.card .btn{margin-top:.7rem}
+.card .big{font-family:"Poppins",sans-serif;font-weight:600;font-size:1.25rem}
+#gallery-empty{background:var(--glass);border:1px solid var(--glass-b);border-radius:20px;padding:2rem;text-align:center;color:var(--muted)}
+@media (min-width:900px) and (hover:hover){.card{backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%)}}
+@media (max-width:820px){.cards{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -122,11 +136,10 @@ footer{padding:0 0 3rem;color:var(--muted);text-align:center;font-size:.95rem}
 <div class="progress" aria-hidden="true"></div>
 <div class="top"><div class="wrap">
   <header class="nav">
-    <a class="logo" href="#top"><i>HS</i>Himanshu Shakya</a>
-    <nav><a href="#about">About</a><a href="#work">Journey</a><a href="#subjects">Subjects</a><a href="#gallery">Gallery</a><a class="cta" href="#contact">Contact</a></nav>
+    <a class="logo" href="index.html"><i>HS</i>Himanshu Shakya</a>
+    <nav><a href="index.html" class="active">Home</a><a href="about.html">About</a><a href="journey.html">Journey</a><a href="subjects.html">Subjects</a><a href="gallery.html">Gallery</a><a class="cta" href="contact.html">Contact</a></nav>
   </header>
 </div></div>
-
 <div class="band" id="top">
   <div class="wrap">
     <div class="hero">
@@ -134,17 +147,13 @@ footer{padding:0 0 3rem;color:var(--muted);text-align:center;font-size:.95rem}
         <span class="chip">CA Foundation cleared, May 2026</span>
         <h1>Himanshu<br>Shakya</h1>
         <div class="rule"></div>
-        <p>I’m a CA Intermediate student from Fatehabad, Haryana, preparing for both groups in May 2027.</p>
-        <div class="btns">
-          <a class="btn primary" href="#work">See my journey</a>
-          <a class="btn light" href="#contact">Get in touch</a>
-        </div>
+        <p>I&rsquo;m a CA Intermediate student from Fatehabad, Haryana, preparing for both groups in May 2027.</p>
+        <div class="btns"><a class="btn primary" href="journey.html">See my journey</a><a class="btn light" href="contact.html">Get in touch</a></div>
       </div>
       <div class="slot profile" data-file="images/profile.jpg"><img alt="Himanshu Shakya" decoding="async" fetchpriority="high"></div>
     </div>
   </div>
 </div>
-
 <div class="wrap">
   <div class="stats reveal">
     <div class="stat"><b>May 2026</b><span>CA Foundation cleared</span></div>
@@ -152,78 +161,30 @@ footer{padding:0 0 3rem;color:var(--muted);text-align:center;font-size:.95rem}
     <div class="stat"><b>2</b><span>Groups</span></div>
     <div class="stat"><b>6</b><span>Papers</span></div>
   </div>
-
   <main>
-    <section id="about" class="reveal">
-      <div class="eyebrow">About</div>
-      <h2>About me</h2>
-      <div class="about">
-        <div>
-          <p>I’m Himanshu, a student on the Chartered Accountancy path with ICAI. I enjoy numbers, accounts and understanding how businesses really work.</p>
-          <p>I passed the CA Foundation exam in May 2026 and I’m now preparing for both groups of CA Intermediate, with my exam in May 2027. I use this page to share my progress and connect with other students and professionals.</p>
-        </div>
-        <dl class="facts">
-          <dt>Studying</dt><dd>CA Intermediate, exam May 2027</dd>
-          <dt>Cleared</dt><dd>CA Foundation, May 2026</dd>
-          <dt>Based in</dt><dd>Fatehabad, Haryana</dd>
-        </dl>
-      </div>
-    </section>
-
-    <section id="work" class="reveal">
-      <div class="eyebrow">Path to CA</div>
-      <h2>My CA journey</h2>
-      <ol class="timeline">
-        <li><div class="tl"><h3>CA Foundation</h3><small>Cleared, May 2026</small><p>The first level of the CA course. I cleared it and built a base in accounting, business law, mathematics and economics.</p></div></li>
-        <li class="now"><div class="tl"><h3>CA Intermediate</h3><small>Exam May 2027</small><p>The second level of the CA course. I’m preparing for both groups.</p></div></li>
-        <li class="next"><div class="tl"><h3>Articleship and CA Final</h3><small>Next</small><p>Practical training with a CA firm, followed by the final exams to become a Chartered Accountant.</p></div></li>
-      </ol>
-    </section>
-
-    <section id="subjects" class="reveal">
-      <div class="eyebrow">Syllabus</div>
-      <h2>What I study</h2>
-      <p class="sub">The six papers of CA Intermediate, in two groups.</p>
-      <div class="groups">
-        <div class="group"><h3>Group 1</h3><ul><li>Advanced Accounting</li><li>Corporate and Other Laws</li><li>Taxation</li></ul></div>
-        <div class="group g2"><h3>Group 2</h3><ul><li>Cost and Management Accounting</li><li>Auditing and Ethics</li><li>Financial Management and Strategic Management</li></ul></div>
-      </div>
-    </section>
-
-    <section id="gallery" class="reveal">
-      <div class="eyebrow">Gallery</div>
-      <h2>Moments</h2>
-      <p class="sub">Moments from my CA journey.</p>
-      <div class="gallery">
-        <div class="slot" data-file="images/gallery-1.jpg"><img alt="Gallery image 1" decoding="async"></div>
-        <div class="slot" data-file="images/gallery-2.jpg"><img alt="Gallery image 2" decoding="async"></div>
-        <div class="slot" data-file="images/gallery-3.jpg"><img alt="Gallery image 3" decoding="async"></div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact reveal">
-      <h2>Let’s connect</h2>
-      <p>Studying for CA too, or want to talk about the course? Message me on WhatsApp at <a href="tel:+918059963643">8059963643</a>.</p>
-      <div class="btns">
-        <a class="btn li ext" href="https://www.linkedin.com/in/himanshu-shakya-2245173b5" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn ig ext" href="https://www.instagram.com/himanshux_shakya" target="_blank" rel="noopener">Instagram</a>
-        <a class="btn sc ext" href="https://www.snapchat.com/add/himxnshu-0001" target="_blank" rel="noopener">Snapchat</a>
+    <section class="reveal">
+      <div class="eyebrow">Explore</div>
+      <h2>Explore my website</h2>
+      <div class="cards">
+<div class="card" style="--c:var(--indigo)"><h3>About me</h3><p>Who I am and what I am working towards.</p><a class="btn primary" href="about.html">About me</a></div><div class="card" style="--c:var(--teal)"><h3>My CA journey</h3><p>From CA Foundation to CA Final, step by step.</p><a class="btn primary" href="journey.html">View journey</a></div><div class="card" style="--c:var(--rose)"><h3>What I study</h3><p>The six papers of CA Intermediate.</p><a class="btn primary" href="subjects.html">See subjects</a></div><div class="card" style="--c:var(--sky)"><h3>Contact me</h3><p>Call, or find me on LinkedIn, Instagram and Snapchat.</p><a class="btn primary" href="contact.html">Contact me</a></div>
       </div>
     </section>
   </main>
-  <footer><div class="social"><a href="https://www.linkedin.com/in/himanshu-shakya-2245173b5" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/himanshux_shakya" target="_blank" rel="noopener">Instagram</a><a href="https://www.snapchat.com/add/himxnshu-0001" target="_blank" rel="noopener">Snapchat</a></div>© <span id="yr">2026</span> Himanshu Shakya. All rights reserved.</footer>
+</div>
+<div class="wrap">
+  <footer><div class="social"><a href="https://www.linkedin.com/in/himanshu-shakya-2245173b5" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/himanshux_shakya" target="_blank" rel="noopener">Instagram</a><a href="https://www.snapchat.com/add/himxnshu-0001" target="_blank" rel="noopener">Snapchat</a></div>&copy; <span id="yr">2026</span> Himanshu Shakya. All rights reserved.</footer>
 </div>
 <script>
 document.documentElement.classList.add('js');
-document.getElementById('yr').textContent=new Date().getFullYear();
+var y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();
 document.querySelectorAll('.slot').forEach(function(s){
   var img=s.querySelector('img'),tried=0;
   img.addEventListener('load',function(){s.classList.add('has')});
   img.addEventListener('error',function(){
     if(!tried){tried=1;img.src=s.dataset.file.replace('images/','');return}
-    if(s.classList.contains('profile'))document.querySelector('.hero').classList.add('solo');s.remove();
-    var g=document.querySelector('#gallery .gallery');
-    if(g&&!g.children.length){document.getElementById('gallery').remove();var l=document.querySelector('a[href="#gallery"]');if(l)l.remove()}
+    if(s.classList.contains('profile')){var h=document.querySelector('.hero');if(h)h.classList.add('solo')}
+    var g=s.parentNode;s.remove();
+    if(g&&g.classList.contains('gallery')&&!g.children.length){var e=document.getElementById('gallery-empty');if(e)e.hidden=false;g.remove()}
   });
   img.src=s.dataset.file;
 });
@@ -232,6 +193,7 @@ if('IntersectionObserver' in window){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -5% 0px'});
   els.forEach(function(e){io.observe(e)});
 }else{els.forEach(function(e){e.classList.add('in')})}
+
 </script>
 </body>
 </html>
